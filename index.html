@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>辽韵小匠 - AI驱动的儿童非遗创作与成长陪伴系统</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ornament cloud cloud-a"></div>
+    <div class="ornament cloud cloud-b"></div>
+    <div class="ornament cloud cloud-c"></div>
+
+    <header class="brand-hero" aria-label="项目标题">
+      <div class="seal-mark" aria-hidden="true">辽</div>
+      <div>
+        <h1><span>辽韵小匠</span>——AI驱动的儿童非遗创作与成长陪伴系统</h1>
+        <p>看见非遗之美 · 探索文化之趣 · 创造属于我的传承</p>
+      </div>
+    </header>
+
+    <main class="workspace" aria-label="辽韵小匠系统原型">
+      <section class="prototype-shell">
+        <div class="app-topbar">
+          <div class="top-left">
+            <button class="icon-button" type="button" data-go="home" aria-label="返回首页">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5v8a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+            </button>
+            <div class="app-logo">
+              <span class="logo-flower" aria-hidden="true"></span>
+              <div>
+                <strong>辽韵小匠</strong>
+                <small id="screenSubtitle">儿童非遗创作与成长陪伴系统</small>
+              </div>
+            </div>
+          </div>
+          <div class="top-status">
+            <div class="coin-pill" aria-label="星币数量">
+              <span></span>
+              <strong id="coinCount">1200</strong>
+            </div>
+            <button class="avatar-button" type="button" data-go="growth" aria-label="进入成长页">
+              <img src="assets/hero-liaoyun.png" alt="" />
+            </button>
+          </div>
+        </div>
+
+        <div class="app-body">
+          <nav class="side-nav" aria-label="主要功能">
+            <button class="nav-item active" type="button" data-screen="home">
+              <span class="nav-icon book"></span>
+              <span>首页</span>
+            </button>
+            <button class="nav-item" type="button" data-screen="story">
+              <span class="nav-icon scroll"></span>
+              <span>故事学堂</span>
+            </button>
+            <button class="nav-item" type="button" data-screen="ask">
+              <span class="nav-icon bot"></span>
+              <span>AI小问答</span>
+            </button>
+            <button class="nav-item" type="button" data-screen="workshop">
+              <span class="nav-icon brush"></span>
+              <span>创作工坊</span>
+            </button>
+            <button class="nav-item" type="button" data-screen="growth">
+              <span class="nav-icon medal"></span>
+              <span>我的成长</span>
+            </button>
+            <button class="nav-item" type="button" data-screen="family">
+              <span class="nav-icon plan"></span>
+              <span>家长教师</span>
+            </button>
+          </nav>
+
+          <section class="screen active" id="home" aria-labelledby="homeTitle">
+            <div class="home-hero">
+              <img src="assets/hero-liaoyun.png" alt="辽韵小匠主视觉插画" />
+              <div class="home-copy">
+                <span class="eyebrow">今日推荐</span>
+                <h2 id="homeTitle">探索非遗之美<br />创造文化新生</h2>
+                <p>和AI小伙伴一起开启非遗之旅吧！</p>
+                <div class="hero-actions">
+                  <button class="primary-action" type="button" data-screen="story">进入故事</button>
+                  <button class="soft-action" type="button" data-screen="workshop">开始创作</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="interest-panel">
+              <div>
+                <h3>小匠启程</h3>
+                <p>选择今天的兴趣，系统会推荐合适任务。</p>
+              </div>
+              <div class="chip-row" role="list" aria-label="兴趣选择">
+                <button class="chip active" type="button" data-interest="剪纸">剪纸</button>
+                <button class="chip" type="button" data-interest="节日">节日</button>
+                <button class="chip" type="button" data-interest="皮影">皮影</button>
+                <button class="chip" type="button" data-interest="纹样">纹样</button>
+                <button class="chip" type="button" data-interest="亲子">亲子</button>
+              </div>
+            </div>
+
+            <div class="home-grid">
+              <button class="feature-card warm" type="button" data-screen="story">
+                <span class="feature-art story-art"></span>
+                <strong>故事学堂</strong>
+                <small>听一段辽韵故事</small>
+              </button>
+              <button class="feature-card cool" type="button" data-screen="ask">
+                <span class="feature-art bot-art"></span>
+                <strong>AI小问答</strong>
+                <small>把文化问题讲明白</small>
+              </button>
+              <button class="feature-card rose" type="button" data-screen="workshop">
+                <span class="feature-art brush-art"></span>
+                <strong>创作工坊</strong>
+                <small>做一张自己的窗花</small>
+              </button>
+              <button class="feature-card gold" type="button" data-screen="growth">
+                <span class="feature-art medal-art"></span>
+                <strong>我的成长</strong>
+                <small>收集非遗徽章</small>
+              </button>
+            </div>
+
+            <aside class="today-task">
+              <div class="task-title">
+                <span></span>
+                <strong id="recommendTitle">剪纸小兔子窗花</strong>
+              </div>
+              <p id="recommendCopy">7岁 · 15分钟 · 认识对称纹样，完成一张红色窗花。</p>
+              <div class="task-steps">
+                <button type="button" data-flow="story">看故事</button>
+                <button type="button" data-flow="ask">问一问</button>
+                <button type="button" data-flow="workshop">做作品</button>
+                <button type="button" data-flow="growth">得徽章</button>
+              </div>
+            </aside>
+          </section>
+
+          <section class="screen" id="story" aria-labelledby="storyTitle">
+            <div class="story-layout">
+              <aside class="story-menu">
+                <button class="story-tab active" type="button" data-story="papercut">辽宁剪纸</button>
+                <button class="story-tab" type="button" data-story="festival">节日民俗</button>
+                <button class="story-tab" type="button" data-story="shadow">皮影光影</button>
+                <button class="story-tab" type="button" data-story="pattern">吉祥纹样</button>
+                <button class="story-tab" type="button" data-story="music">锦州鼓乐</button>
+              </aside>
+              <article class="story-main">
+                <div class="section-heading">
+                  <span class="flower-dot"></span>
+                  <div>
+                    <h2 id="storyTitle">辽宁剪纸 · 窗花的故事</h2>
+                    <p id="storyKicker">故事学习页</p>
+                  </div>
+                </div>
+                <div class="heritage-carousel" aria-label="非遗真实照片轮播">
+                  <div class="carousel-head">
+                    <div>
+                      <span class="agent-badge">真实场景</span>
+                      <strong>从真实手作里看见传统</strong>
+                      <p id="carouselIntro">滚动鼠标滚轮或点击按钮，看看剪纸、课堂创作、皮影和节日材料。</p>
+                    </div>
+                    <div class="carousel-controls">
+                      <button type="button" class="carousel-button" id="photoPrev" aria-label="上一张照片"></button>
+                      <button type="button" class="carousel-button next" id="photoNext" aria-label="下一张照片"></button>
+                    </div>
+                  </div>
+                  <div class="photo-track" id="photoTrack" tabindex="0">
+                    <article class="photo-slide active" data-photo-index="0">
+                      <img src="assets/photo-papercut-hands.png" alt="手工剪纸真实场景照片" />
+                      <div>
+                        <strong>折纸与剪裁</strong>
+                        <p>从一张红纸开始，对折、描线、剪开，孩子能直观看到“对称”怎样变成窗花。</p>
+                      </div>
+                    </article>
+                    <article class="photo-slide" data-photo-index="1">
+                      <img src="assets/photo-children-craft.png" alt="儿童课堂非遗创作照片" />
+                      <div>
+                        <strong>课堂共创</strong>
+                        <p>把非遗变成孩子可参与的任务，观察、拼贴、配色和展示都能形成学习闭环。</p>
+                      </div>
+                    </article>
+                    <article class="photo-slide" data-photo-index="2">
+                      <img src="assets/photo-shadow-puppet.png" alt="皮影光影教学照片" />
+                      <div>
+                        <strong>皮影光影</strong>
+                        <p>灯光、影偶和幕布让传统故事动起来，孩子在光影里理解角色和叙事。</p>
+                      </div>
+                    </article>
+                    <article class="photo-slide" data-photo-index="3">
+                      <img src="assets/photo-festival-craft.png" alt="节日非遗材料照片" />
+                      <div>
+                        <strong>节日材料</strong>
+                        <p>龙舟、灯笼、香囊和水波纹把传统节日与孩子熟悉的生活经验连接起来。</p>
+                      </div>
+                    </article>
+                  </div>
+                  <div class="carousel-dots" id="photoDots" aria-label="照片轮播分页">
+                    <button class="active" type="button" data-photo-dot="0" aria-label="第1张"></button>
+                    <button type="button" data-photo-dot="1" aria-label="第2张"></button>
+                    <button type="button" data-photo-dot="2" aria-label="第3张"></button>
+                    <button type="button" data-photo-dot="3" aria-label="第4张"></button>
+                  </div>
+                </div>
+                <div class="story-content-card">
+                  <img id="storyImage" src="assets/story-papercut.png" alt="红色剪纸窗花故事图" />
+                  <div class="story-text">
+                    <h3 id="storyName">小兔子的窗花新衣</h3>
+                    <p id="storyText">
+                      过年前，小兔子想给奶奶的窗户做一件红红的新衣。AI小师傅告诉它：窗花常常用对称的花朵、蝴蝶和祥云表达祝福。小兔子先把纸对折，再剪出半朵花，展开后就变成了一朵完整的团圆花。
+                    </p>
+                    <div class="audio-card">
+                      <button class="play-button" type="button" aria-label="播放故事"></button>
+                      <div class="audio-line"><span></span></div>
+                      <small>00:00 / 02:30</small>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="question-row">
+                  <button class="question-card" type="button" data-question="为什么窗花常常是红色？">
+                    <strong>想一想</strong>
+                    <span>为什么窗花常常是红色？</span>
+                  </button>
+                  <button class="question-card" type="button" data-question="对称图案有什么特点？">
+                    <strong>找一找</strong>
+                    <span>图案里有哪些对称形状？</span>
+                  </button>
+                  <button class="question-card" type="button" data-screen="workshop">
+                    <strong>做一做</strong>
+                    <span>进入工坊完成窗花作品</span>
+                  </button>
+                </div>
+                <div class="heritage-detail-grid" aria-label="传统文化详细介绍">
+                  <article>
+                    <span>01</span>
+                    <h3>传统来源</h3>
+                    <p>辽宁剪纸来自民间生活，常用于春节、婚庆、节日装饰和家庭祝福。它不是只挂在墙上的图案，而是人们把愿望、审美和生活经验剪进纸里。</p>
+                  </article>
+                  <article>
+                    <span>02</span>
+                    <h3>纹样寓意</h3>
+                    <p>花朵象征美好，鱼常与“有余”相连，蝴蝶有灵动与喜悦的意味，祥云和水波纹常表达平安、顺遂与流动的生命力。</p>
+                  </article>
+                  <article>
+                    <span>03</span>
+                    <h3>制作步骤</h3>
+                    <p>先选红纸，再对折或多次折叠；轻轻画出半个图案；沿线剪开；最后展开整理。儿童体验时要使用圆角剪刀，并由家长或老师陪同。</p>
+                  </article>
+                  <article>
+                    <span>04</span>
+                    <h3>儿童体验</h3>
+                    <p>系统把传统知识拆成“看照片、听故事、问AI、做作品、得反馈”的步骤，让孩子从观看者变成小小创作者。</p>
+                  </article>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section class="screen" id="ask" aria-labelledby="askTitle">
+            <div class="ask-layout">
+              <aside class="assistant-card">
+                <img src="assets/ai-mascot.png" alt="AI小师傅形象" />
+                <div class="bubble">
+                  <strong>你好！我是AI小师傅。</strong>
+                  <span>有什么关于非遗的问题，都可以问我。</span>
+                </div>
+              </aside>
+              <div class="chat-panel">
+                <div class="section-heading">
+                  <span class="flower-dot"></span>
+                  <div>
+                    <h2 id="askTitle">AI小问答</h2>
+                    <p>知识库约束 · 儿童化表达 · 安全提醒</p>
+                  </div>
+                </div>
+                <div class="chat-history" id="chatHistory" aria-live="polite">
+                  <div class="message user">剪纸是怎么做出来的？</div>
+                  <div class="message ai">
+                    剪纸先把纸折叠，再用剪刀剪出半个图案，展开后就会出现对称的花纹。辽宁剪纸常用花朵、动物和节日图案，表达祝福和团圆。
+                  </div>
+                  <div class="answer-visual">
+                    <div class="fold-demo">
+                      <span></span><i></i><span></span><i></i><span></span><i></i><b></b>
+                    </div>
+                    <div class="audio-card compact">
+                      <button class="play-button" type="button" aria-label="播放回答"></button>
+                      <div class="audio-line"><span></span></div>
+                      <small>00:00 / 01:10</small>
+                    </div>
+                  </div>
+                </div>
+                <div class="suggestion-row">
+                  <button type="button" data-ask="还有哪些剪纸题材？">还有哪些剪纸题材？</button>
+                  <button type="button" data-ask="剪纸可以用来装饰什么？">剪纸可以用来装饰什么？</button>
+                  <button type="button" data-ask="我想自己试试剪纸！">我想自己试试剪纸！</button>
+                </div>
+                <div class="agent-console">
+                  <div>
+                    <span class="agent-badge" id="agentStatus">内置AI小师傅</span>
+                    <strong>DeepSeek智能体演示模式</strong>
+                    <p>知识库约束、儿童化表达、任务生成、作品鼓励反馈；真实接入时密钥走后端代理。</p>
+                  </div>
+                  <div class="agent-actions">
+                    <button class="soft-action compact-action" id="toggleAgent" type="button">切换DeepSeek</button>
+                    <button class="primary-action compact-action" id="agentTest" type="button">生成任务卡</button>
+                  </div>
+                  <output id="agentOutput">当前使用内置演示问答，适合离线展示。</output>
+                </div>
+                <form class="chat-input" id="chatForm">
+                  <button type="button" class="mic-button" aria-label="语音输入"></button>
+                  <input id="chatInput" type="text" placeholder="输入你想问的问题..." autocomplete="off" />
+                  <button type="submit" class="send-button" aria-label="发送问题"></button>
+                </form>
+              </div>
+            </div>
+          </section>
+
+          <section class="screen" id="workshop" aria-labelledby="workshopTitle">
+            <div class="workshop-layout">
+              <aside class="tool-rail">
+                <button class="tool-item active" type="button" data-tool="cut">剪纸创作</button>
+                <button class="tool-item" type="button" data-tool="color">染色体验</button>
+                <button class="tool-item" type="button" data-tool="pattern">纹样设计</button>
+                <button class="tool-item" type="button" data-tool="gallery">我的作品</button>
+              </aside>
+              <div class="workshop-main">
+                <div class="section-heading">
+                  <span class="flower-dot"></span>
+                  <div>
+                    <h2 id="workshopTitle">创作工坊</h2>
+                    <p id="workshopPrompt">选择图案模板，试试自己的非遗创作。</p>
+                  </div>
+                </div>
+                <div class="creation-area">
+                  <div class="template-panel">
+                    <button class="template-card active" type="button" data-template="window">
+                      <span class="mini-pattern window"></span>
+                      <strong>团花窗花</strong>
+                    </button>
+                    <button class="template-card" type="button" data-template="fish">
+                      <span class="mini-pattern fish"></span>
+                      <strong>锦鲤纹样</strong>
+                    </button>
+                    <button class="template-card" type="button" data-template="butterfly">
+                      <span class="mini-pattern butterfly"></span>
+                      <strong>蝴蝶剪影</strong>
+                    </button>
+                    <button class="template-card" type="button" data-template="lantern">
+                      <span class="mini-pattern lantern"></span>
+                      <strong>节日灯笼</strong>
+                    </button>
+                  </div>
+                  <div class="canvas-wrap">
+                    <div class="grid-paper">
+                      <div id="craftCanvas" class="craft-canvas" aria-label="当前创作图案"></div>
+                    </div>
+                    <div class="vertical-actions">
+                      <button type="button" data-action="rotate" aria-label="旋转图案"></button>
+                      <button type="button" data-action="mirror" aria-label="镜像图案"></button>
+                      <button type="button" data-action="spark" aria-label="添加纹样"></button>
+                    </div>
+                  </div>
+                  <aside class="feedback-card">
+                    <img src="assets/workshop-craft.png" alt="创作工坊参考图" />
+                    <strong id="feedbackTitle">AI创作提示</strong>
+                    <p id="feedbackText">团花窗花适合用中心对称的花朵和祥云。可以先选主色，再添加小花纹。</p>
+                  </aside>
+                </div>
+                <div class="workshop-toolbar">
+                  <button type="button" class="toolbar-button undo" data-command="undo" aria-label="撤销"></button>
+                  <button type="button" class="toolbar-button pencil active" data-command="pencil" aria-label="画笔"></button>
+                  <button type="button" class="toolbar-button eraser" data-command="eraser" aria-label="橡皮"></button>
+                  <button type="button" class="toolbar-button save" id="saveWork" data-command="save" aria-label="保存作品"></button>
+                  <button type="button" class="toolbar-button share" data-command="share" aria-label="分享"></button>
+                  <span class="work-status" id="workStatus">画笔模式</span>
+                  <div class="palette" aria-label="颜色选择">
+                    <button class="color-dot active" type="button" data-color="#df1f1f" style="--dot:#df1f1f" aria-label="红色"></button>
+                    <button class="color-dot" type="button" data-color="#f47c20" style="--dot:#f47c20" aria-label="橙色"></button>
+                    <button class="color-dot" type="button" data-color="#f6c342" style="--dot:#f6c342" aria-label="黄色"></button>
+                    <button class="color-dot" type="button" data-color="#27aa96" style="--dot:#27aa96" aria-label="青色"></button>
+                    <button class="color-dot" type="button" data-color="#1f6fd8" style="--dot:#1f6fd8" aria-label="蓝色"></button>
+                    <button class="color-dot" type="button" data-color="#8b58d9" style="--dot:#8b58d9" aria-label="紫色"></button>
+                    <button class="color-dot" type="button" data-color="#111827" style="--dot:#111827" aria-label="黑色"></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="screen" id="growth" aria-labelledby="growthTitle">
+            <div class="growth-layout">
+              <aside class="profile-card">
+                <div class="profile-avatar">
+                  <img src="assets/hero-liaoyun.png" alt="" />
+                </div>
+                <h2 id="growthTitle">小小匠</h2>
+                <strong>LV.5 非遗小达人</strong>
+                <div class="progress-bar"><span id="levelBar"></span></div>
+                <small id="levelText">860 / 1200</small>
+                <dl class="stats-list">
+                  <div><dt>学习时长</dt><dd>36小时</dd></div>
+                  <div><dt>完成作品</dt><dd id="workCount">28个</dd></div>
+                  <div><dt>探索非遗</dt><dd>15项</dd></div>
+                </dl>
+              </aside>
+              <div class="badge-panel">
+                <div class="segmented">
+                  <button class="active" type="button" data-growth-tab="record">成长记录</button>
+                  <button type="button" data-growth-tab="badge">我的勋章</button>
+                  <button type="button" data-growth-tab="stage">作品小舞台</button>
+                </div>
+                <div class="badge-grid">
+                  <article class="badge-card earned" tabindex="0" role="button" data-badge="初识非遗">
+                    <span class="badge-icon star"></span>
+                    <strong>初识非遗</strong>
+                    <time>2024.01.10</time>
+                  </article>
+                  <article class="badge-card earned" tabindex="0" role="button" data-badge="剪纸小能手">
+                    <span class="badge-icon papercut"></span>
+                    <strong>剪纸小能手</strong>
+                    <time>2024.01.18</time>
+                  </article>
+                  <article class="badge-card earned" tabindex="0" role="button" data-badge="创意小达人">
+                    <span class="badge-icon color"></span>
+                    <strong>创意小达人</strong>
+                    <time>2024.02.01</time>
+                  </article>
+                  <article class="badge-card earned" tabindex="0" role="button" data-badge="非遗探索家">
+                    <span class="badge-icon culture"></span>
+                    <strong>非遗探索家</strong>
+                    <time>2024.02.15</time>
+                  </article>
+                  <article class="badge-card locked" tabindex="0" role="button" data-badge="染艺新秀">
+                    <span class="badge-icon lock"></span>
+                    <strong>染艺新秀</strong>
+                    <time>解锁更多勋章</time>
+                  </article>
+                  <article class="badge-card locked" tabindex="0" role="button" data-badge="纹样设计师">
+                    <span class="badge-icon lock"></span>
+                    <strong>纹样设计师</strong>
+                    <time>解锁更多勋章</time>
+                  </article>
+                  <article class="badge-card locked" tabindex="0" role="button" data-badge="传承小使者">
+                    <span class="badge-icon lock"></span>
+                    <strong>传承小使者</strong>
+                    <time>解锁更多勋章</time>
+                  </article>
+                  <article class="badge-card locked" tabindex="0" role="button" data-badge="非遗大师">
+                    <span class="badge-icon lock"></span>
+                    <strong>非遗大师</strong>
+                    <time>持续探索中</time>
+                  </article>
+                </div>
+                <div class="next-path">
+                  <strong>下一步推荐</strong>
+                  <p>完成“端午龙舟队旗”任务，可获得“节日故事家”徽章。</p>
+                  <button class="primary-action" type="button" data-screen="workshop">去完成</button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="screen" id="family" aria-labelledby="familyTitle">
+            <div class="family-layout">
+              <div class="section-heading wide">
+                <span class="flower-dot"></span>
+                <div>
+                  <h2 id="familyTitle">家长陪伴与教师活动包</h2>
+                  <p>亲子活动建议 · 课堂任务生成 · 安全提醒</p>
+                </div>
+              </div>
+              <div class="family-grid">
+                <article class="parent-card">
+                  <h3>家长陪伴中心</h3>
+                  <p id="parentAdvice">孩子最近喜欢剪纸和红色图案，本周可以一起观察窗花里的对称形状。</p>
+                  <ul id="parentList">
+                    <li>10分钟亲子小游戏：找一找家里的对称图案</li>
+                    <li>材料准备：红纸、安全剪刀、胶棒、白纸</li>
+                    <li>鼓励话术：你发现了花纹的方向，很会观察</li>
+                  </ul>
+                  <div class="parent-actions">
+                    <button class="soft-action compact-action" id="refreshParent" type="button">换一个建议</button>
+                    <button class="primary-action compact-action" id="startParent" type="button">开始亲子任务</button>
+                  </div>
+                </article>
+                <article class="teacher-card">
+                  <h3>教师活动包生成</h3>
+                  <div class="form-grid">
+                    <label>
+                      年龄
+                      <select id="ageSelect">
+                        <option>7岁</option>
+                        <option>8岁</option>
+                        <option>9岁</option>
+                      </select>
+                    </label>
+                    <label>
+                      主题
+                      <select id="themeSelect">
+                        <option>辽宁剪纸</option>
+                        <option>端午龙舟</option>
+                        <option>皮影故事</option>
+                      </select>
+                    </label>
+                    <label>
+                      时长
+                      <select id="timeSelect">
+                        <option>30分钟</option>
+                        <option>40分钟</option>
+                        <option>60分钟</option>
+                      </select>
+                    </label>
+                    <label>
+                      形式
+                      <select id="modeSelect">
+                        <option>手工拼贴</option>
+                        <option>大屏互动</option>
+                        <option>亲子共创</option>
+                      </select>
+                    </label>
+                  </div>
+                  <button class="primary-action" id="generatePlan" type="button">生成活动包</button>
+                </article>
+                <article class="plan-card" id="planCard">
+                  <h3>小小窗花设计师</h3>
+                  <p>活动目标：认识剪纸的对称特点，尝试设计一张表达祝福的窗花。</p>
+                  <ol>
+                    <li>故事导入：听“小兔子的窗花新衣”。</li>
+                    <li>观察任务：找出花朵、蝴蝶、祥云三个元素。</li>
+                    <li>创作任务：用红纸完成一张对称窗花。</li>
+                    <li>展示反馈：说出作品中最喜欢的一个图案。</li>
+                  </ol>
+                  <strong>安全提醒：使用剪刀时请在家长或老师陪伴下完成。</strong>
+                  <div class="plan-actions">
+                    <button class="soft-action compact-action" id="copyPlan" type="button">复制方案</button>
+                    <button class="primary-action compact-action" id="summarizePlan" type="button">生成展示摘要</button>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <aside class="workflow-strip" aria-label="完整学习闭环">
+        <button type="button" data-flow="story">看故事</button>
+        <i></i>
+        <button type="button" data-flow="ask">问AI</button>
+        <i></i>
+        <button type="button" data-flow="workshop">做创作</button>
+        <i></i>
+        <button type="button" data-flow="workshop" data-flow-action="feedback">得反馈</button>
+        <i></i>
+        <button type="button" data-flow="growth">存成长</button>
+      </aside>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">作品已保存，获得20星币！</div>
+    <div class="dialog-backdrop" id="detailDialog" hidden>
+      <section class="detail-dialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle">
+        <button class="dialog-close" id="dialogClose" type="button" aria-label="关闭详情"></button>
+        <span class="dialog-mark" aria-hidden="true"></span>
+        <h2 id="dialogTitle">提示</h2>
+        <p id="dialogText">操作完成。</p>
+        <button class="primary-action compact-action" id="dialogConfirm" type="button">知道啦</button>
+      </section>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
